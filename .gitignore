@@ -1,0 +1,19 @@
+# Objetos intermedios de compilación (se regeneran con compilar.bat)
+resources.res
+*.o
+*.obj
+*.d
+*.pch
+
+# Exportaciones y pruebas locales del usuario
+*.csv
+*.tmp
+*.log
+
+# Editores / IDEs / SO
+.vscode/
+.vs/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini

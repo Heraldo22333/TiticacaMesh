@@ -1,0 +1,4 @@
+#define IDR_DEM_ZBIN 101
+#define IDR_OSM_ZBIN 102
+IDR_DEM_ZBIN RCDATA "assets/chucuito_dem.zbin"
+IDR_OSM_ZBIN RCDATA "assets/chucuito_osm.zbin"
